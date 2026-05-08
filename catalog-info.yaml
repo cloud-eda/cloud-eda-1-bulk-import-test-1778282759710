@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: cloud-eda-1-bulk-import-test-1778282759710
+  annotations:
+    github.com/project-slug: cloud-eda/cloud-eda-1-bulk-import-test-1778282759710
+spec:
+  type: other
+  lifecycle: unknown
+  owner: user:default/rhdh-qe-2
